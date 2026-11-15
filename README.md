@@ -5,9 +5,15 @@
 Author: Xiaoxiao Zhouyi, School of Engineering Mathematics and Technology, University of Bristol, UK
 (zhouyixiaoxiao@gmail.com).
 
-This repository contains the article (`paper.pdf`, 41 pages), its Supplementary Material (`supplement.pdf`,
-56 pages), the LaTeX sources of both, the companion notes with the complete proofs of the computer-assisted
-theorems (`proofs/`), and all code and data needed to re-run every number, table and figure.
+This repository contains the article ([`paper.pdf`](paper.pdf), 41 pages), its Supplementary Material
+([`supplement.pdf`](supplement.pdf), 56 pages), the LaTeX sources of both, the companion notes with the complete
+proofs of the computer-assisted theorems ([`proofs/`](proofs/)), and all code and data needed to re-run every number,
+table and figure.
+
+The article develops work begun in the author's MSc dissertation (University of Bristol, 2025).
+[How to cite it](#citation).
+
+Xiaoxiao Zhouyi · [zhouyixiaoxiao.com](https://zhouyixiaoxiao.com/research/)
 
 ## What the paper shows
 
