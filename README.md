@@ -6,7 +6,7 @@ How long does a random walker in a closed box take to first reach a target site?
 
 ![Mean and mode of the first-passage time against lattice size in one, two and three dimensions](figures/readme_mode_vs_mean.png)
 
-*Figure 1 of the article: mean $T$ and mode $t^*$ against lattice size $N$, from one corner to the opposite corner (end to end in one dimension), in steps at activity $q=0.8$. Solid lines: exact continuous-time values; circles: exact discrete-time mode; dashed: closed-form approximation.*
+*Figure 1 of the article: mean $`T`$ and mode $`t^*`$ against lattice size $`N`$, from one corner to the opposite corner (end to end in one dimension), in steps at activity $`q=0.8`$. Solid lines: exact continuous-time values; circles: exact discrete-time mode; dashed: closed-form approximation.*
 
 Author: Xiaoxiao Zhouyi, School of Engineering Mathematics and Technology, University of Bristol, UK
 (zhouyixiaoxiao@gmail.com).
@@ -25,7 +25,7 @@ Xiaoxiao Zhouyi · [zhouyixiaoxiao.com](https://zhouyixiaoxiao.com/research/)
 
 The article studies the first-passage time of a lazy nearest-neighbour random walk on the reflecting lattice
 $\lbrace 0,\dots,N-1\rbrace^d$ (d = 1, 2, 3) to a single absorbing site, and compares its mean $T$ with its most probable value, the
-mode $t^*$.
+mode $`t^*`$.
 
 * **Means.** T = N(N−1)/q in one dimension; in two dimensions a complete proof of the single-sum formula for the
   corner-to-corner mean for every N ≥ 2, an equivalent form that does not overflow in floating point, a single sum
@@ -37,9 +37,9 @@ mode $t^*$.
 * **Modes, computed exactly.** First-passage distributions by time stepping and by Laplace inversion, cross-checked
   by a separately written pole expansion; every mode obtained by time stepping on the lattice without defects is
   certified to be the global maximiser of its distribution (in exact arithmetic for corner-to-corner transport at
-  q ∈ {1/2, 4/5, 1}, otherwise with an a-priori bound on round-off). t\*/T → 0.33328 in one dimension; it falls slowly in two dimensions (0.27 at N = 5, 0.056 at
+  q ∈ {1/2, 4/5, 1}, otherwise with an a-priori bound on round-off). $`t^*/T`$ → 0.33328 in one dimension; it falls slowly in two dimensions (0.27 at N = 5, 0.056 at
   N = 1.7 × 10⁷) and like ln N / N in three (0.0118 at N = 100). **The separation between mean and mode grows with dimension.** A closed form obtained by two-pole asymptotics,
-  $t_{\mathrm{cf}}=T\ln(2dX)/(X+2d-1)$ with $X=\mu_1 qT$, where $\mu_1=(2/d)\sin^2(\pi/2N)$ is the slowest non-zero
+  $`t_{\mathrm{cf}}=T\ln(2dX)/(X+2d-1)`$ with $`X=\mu_1 qT`$, where $`\mu_1=(2/d)\sin^2(\pi/2N)`$ is the slowest non-zero
   relaxation rate of the reflecting lattice at unit rate, reproduces the exact
   continuous-time mode, and the exact discrete-time mode at $q=0.8$, within 1 % (d = 2) and 0.3 % (d = 3) at every
   computed size N ≥ 10. At $q=1$ (companion note R5, not stated in the article, `proofs/R5_certified_computations/`,
@@ -51,11 +51,11 @@ mode $t^*$.
   the centre placements (odd $N$) when $d\ge2$. The bound $4/5$ is sharp: on the chain with $N=4$ the law is unimodal
   exactly when $q\le4/5$. Unimodality fails
   near $q=1$ on the chain, at $q=1$ for some sizes in two dimensions, and for other placements. In one dimension
-  $t^*/T \to 0.33328426549\ldots$ for every activity q, with the mode located to within about one step for every
+  $`t^*/T \to 0.33328426549\ldots`$ for every activity q, with the mode located to within about one step for every
   $N\ge3$ when $q\le4/5$. For corner-to-corner transport in two and three dimensions the scaled error of the closed
-  form, $X\mu_1(t^{*}_{\mathrm{c}}-q t_{\mathrm{cf}})$, where $t^{*}_{\mathrm{c}}$ is the continuous-time mode at unit rate,
+  form, $`X\mu_1(t^{*}_{\mathrm{c}}-q t_{\mathrm{cf}})`$, where $`t^{*}_{\mathrm{c}}`$ is the continuous-time mode at unit rate,
   stays in an explicit bounded window for every $N\ge12$ (d = 2) and $N\ge10$ (d = 3), the
-  leading laws t\* ∼ (4/π²q) N² ln ln N and (6/π²q) N² ln N hold with explicit remainders (in continuous time and, in
+  leading laws $`t^*`$ ∼ (4/π²q) N² ln ln N and (6/π²q) N² ln N hold with explicit remainders (in continuous time and, in
   discrete time, for q ≤ 0.99 once N exceeds an explicit size and for every q < 1 once N exceeds an
   explicit q-dependent size; q = 1 is open), and the closed form is within 0.971 % (d = 2) and 0.275 % (d = 3) of the
   certified exact mode on finite ranges with N ≥ 10 at q = 4/5 and 1/2, and
@@ -69,7 +69,7 @@ mode $t^*$.
   so the ratio stays within 3.3 % of its clean value (0.177 at N = 35) up to p = 0.14; at p = 0.2 the mean of the
   per-placement ratios is 8.9 % above it (the ratio of ensemble means 4.7 %); the rise shrinks with N but is not shown
   to vanish. Where the defects sit decides the direction of any change (forty blocked sites near the target:
-  $t^*/T=0.075$, near the start: $t^*/T=0.233$, compared with $t^*/T=0.177$ on the clean lattice).
+  $`t^*/T=0.075`$, near the start: $`t^*/T=0.233`$, compared with $`t^*/T=0.177`$ on the clean lattice).
 
 ## Contents
 
