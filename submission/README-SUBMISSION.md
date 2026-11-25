@@ -11,7 +11,7 @@ The manuscript and Supplementary Material are ../paper.pdf and ../supplement.pdf
 
 From the repository root, run sh submission/run_checks.sh, or python submission/pdf_audit.py . for the PDF audit. Required dependencies are described in requirements.txt and reproduce.md. No private filesystem path is needed.
 
-These public files document scientific verification. Editorial covering letters and journal-specific declarations are not part of this public verification bundle. No journal submission is asserted.
+These public files document scientific verification.
 
 ## Mathematical scope
 

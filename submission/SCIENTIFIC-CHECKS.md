@@ -1,6 +1,6 @@
 # Scientific checks for the submission package
 
-Executed on 2 October 2026 using Python 3 with NumPy 2.5.3, SciPy 1.18.1 and python-flint 0.9.0. The machine-readable ledger and path-normalized output copies are in `verification/`; its README describes the normalization. Original literal logs remain in the private delivery evidence. Run commands from the source root; substitute a Python interpreter with these dependencies for the recorded local interpreter path.
+Executed on 2 October 2026 using Python 3 with NumPy 2.5.3, SciPy 1.18.1 and python-flint 0.9.0. The machine-readable ledger and path-normalized output copies are in `verification/`; its README describes the normalization. Literal terminal transcripts are not included. Run commands from the source root; substitute a Python interpreter with these dependencies for the recorded local interpreter path.
 
 ## Executed checks
 

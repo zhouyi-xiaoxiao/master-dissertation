@@ -158,7 +158,7 @@
     "seconds": 0.209
   },
   {
-    "name": "MODIFIED",
+    "name": "article-section7-checks",
     "command": [
       "python",
       "code/article/s6b_rigorous_checks.py"
