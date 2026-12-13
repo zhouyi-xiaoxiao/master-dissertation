@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it."
+title: "Mean and most probable first-passage times of lazy random walks in reflecting hypercubic lattices"
+type: software
+authors:
+  - family-names: Zhouyi
+    given-names: Xiaoxiao
+    affiliation: University of Bristol
+    website: https://zhouyixiaoxiao.com/
+repository-code: "https://github.com/zhouyi-xiaoxiao/master-dissertation"
+url: "https://github.com/zhouyi-xiaoxiao/master-dissertation"
+license: "MIT"
+keywords:
+  - first-passage-time
+  - random-walk
+  - reflecting-lattice
+  - hypercubic-lattice
+  - unimodality
+  - modal-scaling
+  - inert-defects
+  - mathematical-physics
+  - reproducibility
+abstract: "Research dissertation on exact means, modes, unimodality, modal scaling, and inert defects in lazy random walks on reflecting hypercubic lattices."

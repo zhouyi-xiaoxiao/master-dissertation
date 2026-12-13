@@ -144,3 +144,32 @@ refuted statements. Section 9 of the article lists the limitations.
 ## Licence
 
 Code: MIT. Text, figures and data: CC BY 4.0. See `LICENSE`.
+
+## Common questions
+
+### What does this repository provide?
+It provides the research materials described above, including the documented source, records, and reproduction or verification entry points that are present in this repository.
+
+### How do I reproduce the results?
+Start with the repository-specific commands in the README. Run the listed environment setup first, then the named reproduction, test, or report-generation command.
+
+### Which claims are supported?
+Only results recorded in the README, papers, data records, tests, and certificates in this repository are in scope.
+
+## Related projects and author
+
+- Research portfolio: https://zhouyixiaoxiao.com/research/
+- Author: https://zhouyixiaoxiao.com/
+- GitHub: https://github.com/zhouyi-xiaoxiao
+
+### BibTeX
+
+```bibtex
+@software{zhouyi_master_dissertation,
+  author = {Zhouyi, Xiaoxiao},
+  title = {Mean and most probable first-passage times of lazy random walks in reflecting hypercubic lattices},
+  year = {2026},
+  url = {https://github.com/zhouyi-xiaoxiao/master-dissertation}
+}
+```
+

@@ -1,0 +1,22 @@
+# Mean and most probable first-passage times of lazy random walks in reflecting hypercubic lattices
+
+> Research dissertation on exact means, modes, unimodality, modal scaling, and inert defects in lazy random walks on reflecting hypercubic lattices.
+
+## Scope
+
+Research dissertation on exact means, modes, unimodality, modal scaling, and inert defects in lazy random walks on reflecting hypercubic lattices. The repository README and its linked records are the authoritative source for equations, assumptions, results, and limitations.
+
+## Navigation
+
+- README: https://github.com/zhouyi-xiaoxiao/master-dissertation#readme
+- Source tree: https://github.com/zhouyi-xiaoxiao/master-dissertation/tree/main
+- Research portfolio: https://zhouyixiaoxiao.com/research/
+- Author: https://zhouyixiaoxiao.com/
+
+## Reproduction
+
+Use the commands documented in README.md and the repository's reproduction or test scripts. Do not infer results from filenames alone. Key entry points include the README, `code/`, `scripts/`, `tests/`, `research/`, `formal/`, or `site/` directories when present.
+
+## Citation
+
+Use CITATION.cff for the repository citation and cite the associated article or dissertation named in README.md.
